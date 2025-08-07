@@ -1,0 +1,11 @@
+Test Data Records - 2025-08-06 19:56:03
+==========================================
+Candidate ID: rec8T3ecqXLwf6knM
+Personal Details: reced9FlJ4Nyyg5O6
+Work Experience: rec6s505LOOHgahD2, reczzWLpwX5PyhsNe
+Salary Preferences: recQzhxUUoIXLpuVO
+
+To test the automation:
+1. Run: python compress.py
+2. Check the Shortlisted Leads table
+3. Verify the candidate was shortlisted
